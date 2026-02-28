@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Uscite - L'aldilà</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #111;
+    color: #fff;
+}
+
+header {
+    background-color: #000;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 3px solid #1e90ff;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #1e90ff;
+}
+
+.container {
+    padding: 40px 10%;
+}
+
+.section-title {
+    border-left: 5px solid #1e90ff;
+    padding-left: 10px;
+    margin-bottom: 30px;
+    font-size: 1.8rem;
+}
+
+/* CALENDARIO */
+
+.calendar {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 8px;
+}
+
+.weekday {
+    text-align: center;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 8px 0;
+    color: #1e90ff;
+    border-bottom: 1px solid #333;
+}
+
+.day {
+    background-color: #1c1c1c;
+    border-radius: 6px;
+    padding: 8px;
+    min-height: 90px;
+    font-size: 12px;
+    position: relative;
+    transition: all 0.2s ease;
+    border: 1px solid #222;
+}
+
+.day:hover {
+    border: 1px solid #1e90ff;
+    transform: translateY(-3px);
+}
+
+.day-number {
+    position: absolute;
+    top: 6px;
+    right: 8px;
+    font-size: 12px;
+    color: #1e90ff;
+    font-weight: bold;
+}
+
+.movie {
+    margin-top: 18px;
+    margin-bottom: 3px;
+}
+footer {
+    background-color: #000;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    border-top: 3px solid #1e90ff;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>L'aldilà</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="uscite.html">Uscite</a>
+        <a href="#">Recensioni</a>
+        <a href="#">Anniversari</a>
+        <a href="#">Contatti</a>
+    </nav>
+</header>
+
+<div class="container">
+<h2 class="section-title">Calendario delle uscite – Marzo 2026</h2>
+
+<div class="calendar">
+
+<div class="weekday">Lun</div>
+<div class="weekday">Mar</div>
+<div class="weekday">Mer</div>
+<div class="weekday">Gio</div>
+<div class="weekday">Ven</div>
+<div class="weekday">Sab</div>
+<div class="weekday">Dom</div>
+
+<div class="day"><div class="day-number">1</div></div>
+
+<div class="day">
+<div class="day-number">2</div>
+<div class="movie">• Lo chiamavano Jeeg Robot</div>
+<div class="movie">• Revenant</div>
+</div>
+
+<div class="day"><div class="day-number">3</div></div>
+<div class="day"><div class="day-number">4</div></div>
+
+<div class="day">
+<div class="day-number">5</div>
+<div class="movie">• Se solo potessi ti prenderei a calci</div>
+<div class="movie">• La Sposa!</div>
+</div>
+
+<div class="day">
+<div class="day-number">6</div>
+<div class="movie">• Good Boy</div>
+</div>
+
+<div class="day"><div class="day-number">7</div></div>
+<div class="day"><div class="day-number">8</div></div>
+
+<div class="day">
+<div class="day-number">9</div>
+<div class="movie">• Moulin Rouge</div>
+<div class="movie">• Fino all'ultimo respiro</div>
+</div>
+
+<div class="day"><div class="day-number">10</div></div>
+<div class="day"><div class="day-number">11</div></div>
+
+<div class="day">
+<div class="day-number">12</div>
+<div class="movie">• Lady Nazca – La signora delle linee</div>
+</div>
+
+<div class="day"><div class="day-number">13</div></div>
+<div class="day"><div class="day-number">14</div></div>
+<div class="day"><div class="day-number">15</div></div>
+
+<div class="day">
+<div class="day-number">16</div>
+<div class="movie">• Barry Lyndon</div>
+</div>
+
+<div class="day"><div class="day-number">17</div></div>
+<div class="day"><div class="day-number">18</div></div>
+<div class="day"><div class="day-number">19</div></div>
+<div class="day"><div class="day-number">20</div></div>
+<div class="day"><div class="day-number">21</div></div>
+<div class="day"><div class="day-number">22</div></div>
+<div class="day"><div class="day-number">23</div></div>
+<div class="day"><div class="day-number">24</div></div>
+<div class="day"><div class="day-number">25</div></div>
+
+<div class="day">
+<div class="day-number">26</div>
+<div class="movie">• Mio fratello è un vichingo</div>
+</div>
+
+<div class="day"><div class="day-number">27</div></div>
+<div class="day"><div class="day-number">28</div></div>
+<div class="day"><div class="day-number">29</div></div>
+<div class="day"><div class="day-number">30</div></div>
+<div class="day"><div class="day-number">31</div></div>
+
+</div>
+
+<footer>
+    <p>© 2026 L'aldilà - Tutti i diritti riservati</p>
+</footer>
+
+</body>
+</html>
